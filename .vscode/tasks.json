@@ -1,0 +1,16 @@
+{
+    "tasks": [
+        {
+            "label": "Odin Build",
+            "type": "shell",
+            "command": "odin",
+            "args": ["build", ".", "-debug"]
+        },
+        {
+            "label": "run",
+            "type": "shell",
+            "command": "odin",
+            "args": ["run", ".", "-debug"]
+        }
+    ]
+}
